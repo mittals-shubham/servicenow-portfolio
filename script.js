@@ -90,7 +90,7 @@ $(document).ready(function() {
         .then(response => {
             if (response.ok) {
                 // Form submission successful, redirect to another page
-                window.location.href = 'https://akshaypatwa.github.io/Personal-Portfolio-Website/';
+                window.location.href = 'https://mittals-shubham.github.io/servicenow-portfolio/';
             }
         })
         .catch(error => {
