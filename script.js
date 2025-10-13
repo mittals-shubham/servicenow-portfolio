@@ -80,7 +80,7 @@ $(document).ready(function() {
     });
 
   // contact form to excel sheet
-  const scriptURL = 'https://script.google.com/macros/s/AKfycbyvMIN1XY3bYoRRvhwUID42F8deSwY8e_OVYZW2Wrp9UD8ms8FbXumhnaeFRP4rB5kYSA/exec';
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbx88Zo07LQRDmPCuK-Gv8YcKHCgIXNxDMHzJbe4QPipYo89LsUCyOLNq86pYbLFUO9e/exec';
   const form = document.forms['contact-form']
   const msg = document.getElementById("msg")
 
