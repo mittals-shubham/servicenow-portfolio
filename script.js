@@ -1,6 +1,6 @@
 $(document).ready(function() {
   var typed = new Typed('#typed-text', {
-    strings: ['SERVICENOW ITSM', 'SERVICENOW CMDB','SERVICENOW DISCOVERY','SERVICENOW INTEGRATIONS','SERVICENOW SecOps','SERVICENOW GRC','SERVICENOW SERVICE PORTAL'],
+    strings: ['SERVICENOW ITSM', 'SERVICENOW CMDB','SERVICENOW DISCOVERY','SERVICENOW INTEGRATIONS','SERVICENOW SERVICE PORTAL'],
     typeSpeed: 20, 
     backSpeed: 20, 
     backDelay: 500, 
