@@ -34,6 +34,7 @@ body{
 .header-area{
   padding:25px 0;
   transition: padding .3s;
+  position: relative;
 }
 
 .profile-text h1 {
@@ -702,8 +703,24 @@ profile-photo .img{
   .header .menu_icon {
     display: block;
   }
-  .header ul{
+  .header ul {
     display: none;
+  }
+  .header ul.mobile-open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #202020;
+    padding: 20px 0;
+    z-index: 100;
+    border-bottom: 2px solid #5fbb4a;
+  }
+  .header ul.mobile-open li {
+    margin: 10px 0;
+    text-align: center;
   }
   .header i{
     color: #e5e5e5;
@@ -812,9 +829,165 @@ profile-photo .img{
 
 /* Add animation for highlighting effect */
 .contact-item i:hover {
-  color: #5fbb4a; /* Change color to green on hover */
-   transition: color 0.3s;
-   box-shadow: #5fbb4a;  
+  color: #5fbb4a;
+  transition: color 0.3s;
 }
 
+
+/*---------------------------Experience Section---------------------------*/
+
+.experience-section {
+  padding: 40px 0;
+}
+
+.experience-section .project-title {
+  margin-bottom: 40px;
+}
+
+.exp-timeline-box {
+  width: 100%;
+}
+
+.exp-timeline {
+  padding: 30px 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  position: relative;
+}
+
+.exp-timeline .timeline-item {
+  position: relative;
+  padding-left: 40px;
+  padding-bottom: 50px;
+}
+
+.exp-timeline .timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.exp-timeline .timeline-item::before {
+  content: "";
+  width: 1px;
+  position: absolute;
+  height: 100%;
+  left: 7px;
+  top: 0;
+  background-color: #5fbb4a;
+}
+
+.exp-timeline .circle-dot {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background-color: #5fbb4a;
+}
+
+.exp-timeline .timeline-title {
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #e5e5e5;
+  line-height: 26px;
+}
+
+.exp-timeline .timeline-company {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.exp-timeline .timeline-text {
+  line-height: 26px;
+  font-size: 15px;
+  font-style: normal;
+  color: #cccccc;
+}
+
+.project-timeline {
+  color: #5fbb4a;
+  font-size: 15px !important;
+  margin-bottom: 6px !important;
+}
+
+
+/*---------------------------Certifications Section---------------------------*/
+
+.certifications-section {
+  padding: 40px 0;
+}
+
+.cert-grid {
+  justify-content: center;
+  gap: 30px;
+}
+
+.cert-card {
+  max-width: 420px;
+}
+
+.cert-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 16px;
+  background-color: #5fbb4a;
+  color: #202020;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+
+/*---------------------------Education Section---------------------------*/
+
+.education-section {
+  padding: 40px 0;
+}
+
+.edu-grid {
+  justify-content: center;
+  gap: 30px;
+}
+
+.edu-grid .project {
+  max-width: 420px;
+}
+
+
+/*---------------------------Skills percentage label---------------------------*/
+
+.skill {
+  position: relative;
+}
+
+.skill-pct {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 13px;
+  color: #5fbb4a;
+  font-weight: 600;
+}
+
+
+/*---------------------------Responsive: new sections---------------------------*/
+
+@media only screen and (max-width: 767px) {
+  .cert-grid,
+  .edu-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cert-card,
+  .edu-grid .project {
+    max-width: 100%;
+  }
+  .exp-timeline {
+    padding: 20px 15px;
+  }
+}
 
